@@ -6,7 +6,7 @@ from aiogram.filters import Command
 from aiogram.types import ReplyKeyboardMarkup, KeyboardButton
 import aiosqlite
 
-TOKEN = "8694554439:AAGwCO0-3A7EuSF9BmLW1fD1YcDO3QfuxDg"  # <-- вставь сюда токен от BotFather
+TOKEN = "8694554439:AAGwCO0-3A7EuSF9BmLW1fD1YcDO3QfuxDg"  
 
 bot = Bot(token=TOKEN)
 dp = Dispatcher()
